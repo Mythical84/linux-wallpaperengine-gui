@@ -1,6 +1,6 @@
 <script lang="ts">
   import { invoke } from "@tauri-apps/api/core";
-    import { set_selected_monitor } from "./wallpaper/wallpaper_handler.svelte";
+  import { set_selected_monitor } from "./wallpaper/wallpaper_handler.svelte";
 
   async function get_monitors(): Promise<string[]> {
     return await invoke('get_monitors')

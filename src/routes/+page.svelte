@@ -9,7 +9,7 @@
 	import { apply_saved_wallpapers, manager_init } from "$lib/wallpaper/saved_wallpapers.svelte";
 	import { set_wallpaper_path, get_wallpaper_path } from "$lib/wallpaper/saved_wallpapers.svelte";
 
-	let selected_wallpaper = $state()
+	let selected_wallpaper = $state(new Wallpaper({}, "", ""))
 	let loaded = $state(true)
 	let loaded_wallpapers: Wallpaper[] = $state([])
 
@@ -88,7 +88,7 @@
 		grid-template-columns: 70vw 27vw;
 		grid-template-rows: 6vh 93vh;
 		grid-template-areas:
-			"a c"
+			"a ."
 			"b c"
 	}
 

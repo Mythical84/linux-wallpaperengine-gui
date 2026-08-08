@@ -36,6 +36,7 @@
       ]
     },
     "shell:allow-kill",
-    "dialog:default"
+    "dialog:default",
+    "opener:default"
   ]
 }

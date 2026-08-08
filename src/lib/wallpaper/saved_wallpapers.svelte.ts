@@ -1,6 +1,5 @@
 import { homeDir, join } from "@tauri-apps/api/path"
 import { open, exists, mkdir, readTextFile } from "@tauri-apps/plugin-fs"
-import { set_selected_monitor, set_wallpaper } from "./wallpaper_handler.svelte"
 import { invoke } from "@tauri-apps/api/core"
 
 export const appdata = ".local/share/wallpaper-engine-gui"
